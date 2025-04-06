@@ -20,6 +20,7 @@ Secure deployment pipelines using AWS CodePipeline or CI/CD tools like GitHub Ac
 
 **Notes:**
 As for the integration with open cti, we had to work a lot on testing their graphql api: 
+<pre> ``` 
 query getAllReports {
   reports(filters: {
     mode: and
@@ -270,5 +271,6 @@ query GetIOCs {
     }
   }
 }
+<pre> ``` 
 
 
