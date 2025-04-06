@@ -7,7 +7,7 @@ Welcome to the capstone-team10 wiki!
 | **Worked with OpenCTI**              | **Worked on the rest-api repository**         | **Worked on the front-end**                       | **Worked on the front-end**                            |                                         |
 | Meeting with the client              | Meeting with the client                        | Meeting with the client                            | Meeting with the client                                | 1                                       |
 | Meetings with the team               | Meetings with the team                         | Meetings with the team                             | Meetings with the team                                 | 1.5                                     |
-| Integrated OpenCTI into the project  | Updated tables in the database                | Handled communication with client                  | Handled project management (Jira + Confluence)         | 8                                       |
+| Integrated OpenCTI into the project  | Updated tables in the database                | Handled communication with client                  | Handled project management (Jira + Confluence)         | 8 (total for this row and everything below)                                      |
 | Carried out OpenCTI research         | Created endpoints for communication with front-end | Created new features in the front-end UI       | Created new features in the front-end UI               |                                         |
 | Updated tables in the database       | Created report generation in the backend      | Connected endpoints with the back-end              | Connected endpoints with the back-end                  |                                         |
 |                                      |                                               | Updated existing UI components                     | Updated existing UI components                         |                                         |
@@ -66,4 +66,8 @@ We plan to continue working on these during the next term and over the summer.
 - Finalize and fully integrate the report-generation feature  
 - Further refine the UI and connect additional features to the backend  
 - Implement role-based access controls for different user types (admins, analysts, general users)
+
+---
+
+## Documents Produced
 
