@@ -2,9 +2,11 @@ Welcome to the capstone-team10 wiki!
 
 ## How Each Member Contributed
 
+** All members contributed to approximately 10 hours per week, depending on circumstances and project deadlines.
+
 | Amani                                 | Kaveri                                        | Naomi                                             | Mariya                                                | Average time per week per member/ hour |
 |---------------------------------------|-----------------------------------------------|----------------------------------------------------|--------------------------------------------------------|-----------------------------------------|
-| **Worked with OpenCTI**              | **Worked on the rest-api repository**         | **Worked on the front-end**                       | **Worked on the front-end**                            |                                         |
+| **Worked on OpenCTI Integration services**              | **Worked on the rest-api repository**         | **Worked on the front-end**                       | **Worked on the front-end**                            |                                         |
 | Meeting with the client              | Meeting with the client                        | Meeting with the client                            | Meeting with the client                                | 1                                       |
 | Meetings with the team               | Meetings with the team                         | Meetings with the team                             | Meetings with the team                                 | 1.5                                     |
 | Integrated OpenCTI into the project  | Updated tables in the database                | Handled communication with client                  | Handled project management (Jira + Confluence)         | 8 (total for this row and everything below)                                      |
