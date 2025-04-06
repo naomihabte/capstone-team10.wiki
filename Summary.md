@@ -34,9 +34,10 @@ Welcome to the capstone-team10 wiki!
 
 ## Summary of Issues We Had to Consider and Resolve
 
-- Creating new mockups on Figma based on updated client requirements  
+- Creating new mockups on Paper and Figma based on updated client requirements: The whole project is all about satisfying the clients, so we took our time designing multiple mockups (low and high fidelity) to capture the desired features and prioritize accordingly. 
 - Updating and adding new UI features to match new designs  
-- Integrating OpenCTI with the project to pull cybersecurity articles  
+- Integrating OpenCTI with the project to pull cybersecurity articles: Time was spent to try to make open cti a standalone service like any other one that is being used. OpenCti is a start up product and they don't have extensive documentation on options to run an open cti instance or documentation to their graphql api. For instance, we had to go through thousands of lines of code in their graphql schema to just get the query that we need for our purposes.
+- Understanding current project: Since this project is a continuation of another group's efforts, understanding the existing code and the architecture was a challenge and took some time. But it was a great learning opportunity.  
 - Creating backend endpoints to serve the data required by the front-end  
 - Creating a backend report-generation process based on front-end data  
 
@@ -47,7 +48,7 @@ Welcome to the capstone-team10 wiki!
 We believe that we achieved most of what we had planned for this term.  
 Our main goals were:
 - Handling OpenCTI integration with the project  
-- Making the UI more functional  
+- Making the UI more functional thanks to robust backend endpoints
 
 These goals were mostly achieved as reflected in the contribution tables above.
 
@@ -68,6 +69,7 @@ We plan to continue working on these during the next term and over the summer.
 - Finalize and fully integrate the report-generation feature  
 - Further refine the UI and connect additional features to the backend  
 - Implement role-based access controls for different user types (admins, analysts, general users)
+- Deploy on AWS
 
 ---
 
