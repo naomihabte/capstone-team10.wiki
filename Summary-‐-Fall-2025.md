@@ -55,7 +55,7 @@ Moreover, the chatbot is still in its early stages, and not fully up to producti
 
 ---
 
-## Challengers encountered
+## Challenges encountered
 
 - Lack of CPU power: Integrating and connecting with llm models was challenging as it took a long amount of time for responses. Compromises had to be made and less 'powerful' models were used which provided less accurate responses.
 - Web scraping challenge: The full content could not be extracted from all sources, which prevented summaries for those articles to be generated.
