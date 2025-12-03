@@ -46,14 +46,11 @@
 
 ## Have We Achieved What We Planned for This Term?
 
-We believe that we achieved most of what we had planned for this term.  
-Our main goals were:
-- 
+We believe that we achieved most of what we had planned for this term. 
+ 
+Our goals were mostly achieved as reflected in the contribution tables above.
 
-These goals were mostly achieved as reflected in the contribution tables above.
-
-One feature was not fully implemented: the report-generation system.  
-The backend was completed, but front-end integration was still in progress when the code freeze began.
+One feature was not fully implemented: the report-generation system.  It works, but does not support different user access rules yet.
 
 Moreover, the chatbot is still in its early stages, and not fully up to production standards. Performance could  be improved by using a more powerful model and increasing CPU power.
 
