@@ -1,6 +1,6 @@
 ## How Each Member Contributed
 
-** All members contributed to approximately 10 hours per week, depending on circumstances and project deadlines.
+**All members contributed to approximately 10 hours per week, depending on circumstances and project deadlines.**
 
 | Amani                                 | Kaveri                                        | Naomi                                             | Mariya                                                | Average time per week per member/ hour |
 |---------------------------------------|-----------------------------------------------|----------------------------------------------------|--------------------------------------------------------|-----------------------------------------|
@@ -37,6 +37,10 @@
 - Corrected unit tests and added new tests
 - Added container for locally hosted ollama model
 - Added container for summarization of articles
+- Handled user authentication
+- Dark/Light mode
+- Support for English and French across website
+- Support for manually adding articles
 
 ---
 
@@ -59,18 +63,24 @@ Moreover, the chatbot is still in its early stages, and not fully up to producti
 
 - Lack of CPU power: Integrating and connecting with llm models was challenging as it took a long amount of time for responses. Compromises had to be made and less 'powerful' models were used which provided less accurate responses.
 - Web scraping challenge: The full content could not be extracted from all sources, which prevented summaries for those articles to be generated.
-
+- Difficulty working on tasks simultaneously: Some tickets depended on each other, and thus the work had to be planned in advance to ensure future tickets would not be held up.
 ---
 ## Handover Plan
 
 - Update all documentation for seamless transition with the client.
-- 
+- Have a final meet with the client to share final status of project.
 
 ---
 
 ## Lessons learned
 
-- Web scraping is not always successful because not all websites support that, and some extraction methods do not work across all sites.
+- Web scraping: It is not always successful because not all websites support that, and some extraction methods do not work across all sites.
+- Requirements are important: Clearly understanding requirements could’ve saved us a lot of time. In our case, ambiguous/missing requirements lead to re-work and last minute implementations.
+- Cascading requirements: The effects of small changes needed to be analyzed extensively.
+Example: One front end requirement change could lead to multiple new tickets concerning the databases and the rest api. 
+- Project Management: Git branches, merge conflicts and updated jira tickets/ documentation. 
+- Time management: Learning which tickets should be prioritized.
+
 
 ---
 ## Documents/Links
