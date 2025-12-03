@@ -1,0 +1,72 @@
+## How Each Member Contributed
+
+** All members contributed to approximately 10 hours per week, depending on circumstances and project deadlines.
+
+| Amani                                 | Kaveri                                        | Naomi                                             | Mariya                                                | Average time per week per member/ hour |
+|---------------------------------------|-----------------------------------------------|----------------------------------------------------|--------------------------------------------------------|-----------------------------------------|
+| **Worked on OpenCTI Integration service + rss feed source repo**              | **Worked on the rest-api, webscrapper, summarizer repositories**         | **Worked on the front-end**                       | **Worked on the front-end**                            |                                         |
+| Meeting with the client              | Meeting with the client                        | Meeting with the client                            | Meeting with the client                                | 1                                       |
+| Meetings with the team               | Meetings with the team                         | Meetings with the team                             | Meetings with the team                                 | 1.5                                     |
+| Integrated OpenCTI into the project  | Webscraper work                | Handled communication with client                  | Handled project management (Jira + Confluence)         | 8 (total for this row and everything below)                                      |
+| Carried out OpenCTI research         | Summarization work | Created new features in the front-end UI       | Created new features in the front-end UI               |                                         |
+| Updated tables in the database       | Unit testing      | Connected endpoints with the back-end              | Connected endpoints with the back-end                  |                                         |
+|                                      |                                               | Updated existing UI components                     | Updated existing UI components                         |                                         |
+
+
+---
+
+## Individual Contributions
+| Amani                                                      | Kaveri                                                                 | Naomi                                                                                       | Mariya                                                              |
+|------------------------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| Added a new repository to handle OpenCTI feed              | Fixed existing unit tests and added new tests                     | Added a feature to allow users to set articles as article-of-note                           | Added light/dark mode options to the application                   |
+| Cleaned up data from OpenCTI                               | Added a container locally hosted llm model | Connected endpoints for updating article view-count and fetching the most-viewed articles | Created page for report creation                                   |
+| Integrated OpenCTI information into existing database tables | Updated webscrapper to extract full article content | Connected endpoints for setting article-of-note and retrieving these articles               | Updated translations between French and English                    |
+| Created new tables to store additional data from OpenCTI   | Added a container and endpoint for batch summarization           | Connected endpoint for viewing articles                                                     |                             |
+| Corrected bug in front-end code                            | Updated rest-api repo to connect to ollama model | Connected endpoint for getting reports                                                      | Created a drag-and-drop feature to add articles to a report        |
+| Lead the docker set up and integration between all services                                                           | Added embedding creation for article content                                           | Created a feature for previewing reports before generation                                  | Added a settings menu                                              |
+
+
+
+---
+
+## Summary of Issues We Had to Consider and Resolve
+
+- Updating and adding new UI features to match new designs  
+- Creating backend endpoints to serve the data required by the front-end  
+- Creating a backend report-generation process based on front-end data  
+- Corrected unit tests and added new tests
+- Added container for locally hosted ollama model
+- Added container for summarization of articles
+
+---
+
+## Have We Achieved What We Planned for This Term?
+
+We believe that we achieved most of what we had planned for this term.  
+Our main goals were:
+- 
+
+These goals were mostly achieved as reflected in the contribution tables above.
+
+One feature was not fully implemented: the report-generation system.  
+The backend was completed, but front-end integration was still in progress when the code freeze began.
+
+Moreover, the chatbot is still in its early stages, and not fully up to production standards. Performance could  be improved by using a more powerful model and increasing CPU power.
+
+---
+
+## Handover Plan
+
+- Update all documentation for seamless transition with the client.
+- 
+
+---
+
+## Lessons learned
+
+- Web scraping is not always successful because not all websites support that, and some extraction methods do not work across all sites.
+
+---
+## Documents/Links
+
+- Confluence: https://capstone-t25.atlassian.net/wiki/spaces/C2/overview
