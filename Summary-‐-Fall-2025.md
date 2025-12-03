@@ -29,7 +29,7 @@
 
 ---
 
-## Summary of Issues We Had to Consider and Resolve
+## Achievements / Summary of Issues We Had to Consider and Resolve
 
 - Updating and adding new UI features to match new designs  
 - Creating backend endpoints to serve the data required by the front-end  
