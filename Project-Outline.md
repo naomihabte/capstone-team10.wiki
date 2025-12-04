@@ -1,6 +1,6 @@
 ## **Outline:** 
 
-Our project is the Cybersecurity Threat News Automatic Report Generation. We will work on an application that collects cybersecurity news from RSS feeds, extracts information from the articles therein, scrapes a list of reputable sources for security related news, extracts IOCs (IPs, domains, Hashes, etc), and then produces reports. Our goal for this capstone is primarily to make the front end of the current web app more intuitive, user friendly and responsive to different screen sizes. The web app should allow analysts to sign up and sign in, and get security related information to the organization they are interested in, they should be able to manage and generate reports efficiently with important insight and have it sent to them by email. We also envision visually appealing statistics and graphics, as well as an AI powered chatbot to help the analysts analyze the content. The system would then be deployed to AWS infrastructure, so changes to the backend will occur. The tool would be an excellent resource for cybersecurity analysts in order to detect threats rapidly, and act proactively to protect their organization infrastructure.
+Our project is the Cybersecurity Threat News Automatic Report Generation. It is an application that collects cybersecurity news from OpenCTI, extracts information from the articles there, scrapes a list of reputable sources for security related news, extracts IOCs (IPs, domains, Hashes, etc), and then produces reports. Our goal for this capstone is primarily to make the front end of the current web app more intuitive, user friendly and responsive to different screen sizes. The web app should allow analysts to sign up and sign in, and get security related information to the organization they are interested in, they should be able to manage and generate reports efficiently with important insight and have it sent to them by email. An AI powered chatbot helps the analysts analyze the content. The tool would be an excellent resource for cybersecurity analysts in order to detect threats rapidly, and act proactively to protect their organization infrastructure.
 
 **Team members and their roles:**
 
@@ -8,7 +8,7 @@ Mariya Frolova  300264691  [mfrol096@uottawa.ca](mailto:mfrol096@uottawa.ca)  Pr
 
 Naomi Habte  300228315  [nhabt020@uottawa.ca](mailto:nhabt020@uottawa.ca)  Business Analyst/Developer
 
-Amani Louendriz  300218319  [aloue024@uottawa.ca](mailto:aloue024@uottawa.ca)  Architect/Developer
+Amani Louendriz  300218319  [aloue024@uottawa.ca](mailto:aloue024@uottawa.ca)  Co-Project Manager/Architect/Developer
 
 Kaveri Yeten  300237057  [kyete062@uottawa.ca](mailto:kyete062@uottawa.ca)  QA Analyst/Developer
 
@@ -18,16 +18,15 @@ Kaveri Yeten  300237057  [kyete062@uottawa.ca](mailto:kyete062@uottawa.ca)  QA A
 **Benefit to customer: **
 Completing this project will provide many benefits to the customer by completing the finishing touches to the optimization, streamlining, and automating of the report generation process and giving the customer a perfectly usable and user-friendly website that matches their expectations of the final product.
 
-**Key things to accomplish:**
-* Complete and user-friendly frontend
-* Integration of AI powered Chatbot
-* Deployment to AWS (changes to the backend)
-* Integration of more features as we gain more insight into this project
+**Key things accomplished:**
+* User-friendly frontend
+* Integration of an AI powered Chatbot
+* Capability to generate reports of a certain email template
+* Integration of the OpenCTI platform
 
 **Criteria for success:**
 * Seamless integration of the front end with the back end, ensuring smooth functionality across all features.
 * Fully functional, visually appealing, and responsive front-end pages that adapt to various screen sizes.
-* Deployment of the application to AWS infrastructure, meeting security and performance benchmarks.
 * Successful implementation of an AI-powered chatbot capable of assisting analysts with insights and analysis.
 * User-friendly front-end 
 * Integration of OpenCTI relational database architecture
