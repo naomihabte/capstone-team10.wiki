@@ -24,7 +24,7 @@ One service isn't shown here, it is the article-summarizer, it is a newly added 
 
 -> Web framework (Angular)
 
--> Integration of visualization libraries (TailwindCSS, or radixUI)
+-> Integration of visualization libraries (Angular Material, TailwindCSS)
 
 -> Authentication system implemented 
 
