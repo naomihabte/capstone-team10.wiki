@@ -13,4 +13,4 @@
 * User-friendly front-end
 * Integration of OpenCTI relational database architecture
 
-The details of the requirements are available on: [[text](https://capstone-t25.atlassian.net/wiki/spaces/C2/overview?atl_f=HOMEFEED)](https://capstone-t25.atlassian.net/wiki/spaces/C2/overview?atl_f=HOMEFEED)
+The details of the requirements are available on: [[https://capstone-t25.atlassian.net/wiki/spaces/C2/overview?atl_f=HOMEFEED](https://capstone-t25.atlassian.net/wiki/spaces/C2/overview?atl_f=HOMEFEED)](https://capstone-t25.atlassian.net/wiki/spaces/C2/overview?atl_f=HOMEFEED)
