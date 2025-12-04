@@ -15,7 +15,7 @@ Kaveri Yeten  300237057  [kyete062@uottawa.ca](mailto:kyete062@uottawa.ca)  QA A
 
 ## Objectives
 
-**Benefit to customer: **
+**Benefit to customer:**
 
 Completing this project will provide many benefits to the customer by completing the finishing touches to the optimization, streamlining, and automating of the report generation process and giving the customer a perfectly usable and user-friendly website that matches their expectations of the final product.
 
