@@ -1,4 +1,6 @@
 <img width="468" alt="Architecture1" src="https://github.com/user-attachments/assets/851dcfdd-02a6-4c5d-a706-23f96fa979b2" />
+<img width="1120" height="332" alt="ArchitectureUpdated" src="https://github.com/user-attachments/assets/3ebe8350-1dfd-4175-8058-01f013e65270" />
+
 
 **Frontend:**
 
