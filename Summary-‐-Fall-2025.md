@@ -1,3 +1,4 @@
+During the final presentation we ran out of time, so we couldn't present the chatbot feature that Kaveri worked on, here is a small demonstration that we wanted to present: https://docs.google.com/file/d/1kxiFEo8J3nAPQkSXB-hPZaeNicIMHImC/preview
 ## How Each Member Contributed
 
 **All members contributed to approximately 10 hours per week, depending on circumstances and project deadlines.**
